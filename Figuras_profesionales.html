@@ -1,0 +1,557 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figuras profesionales | Unidad Educativa Jaime Roldós Aguilera</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --vino:#6D0019; --rojo:#A11226; --oscuro:#2E2E2E;
+  --crema:#f7f4f2; --texto:#292929; --blanco:#fff; --dorado:#e6bd70;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--texto);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.topbar{background:var(--oscuro);color:#fff;text-align:center;padding:8px 15px;font-size:.88rem}
+header{background:linear-gradient(110deg,var(--vino),var(--rojo));color:#fff;padding:18px 5%;display:flex;align-items:center;gap:18px}
+.logo{width:82px;height:82px;border-radius:50%;object-fit:contain;background:#fff;padding:5px}
+.brand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;flex:1}
+.brand h1 {font-family: "DynaPuff", cursive;font-size: clamp(1.3rem, 2.5vw, 2rem);font-weight: 600;margin: 0;line-height: 1.3;text-align: center;letter-spacing: 1px}
+.brand p{margin:5px 0 0;font-size:.92rem;text-align:center}
+
+nav{background:var(--oscuro);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 10px #0002}
+.nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:0 12px}
+nav a{display:block;padding:14px 13px;font-size:.9rem;transition:.2s}
+nav a:hover,nav a:focus{background:var(--rojo);outline:none}
+
+.hero{min-height:440px;background:linear-gradient(#0007,#0007),url("../imagenes_pagina_web/colegio.png") center/cover;display:grid;place-items:center;text-align:center;color:white;padding:50px 20px}
+
+/* BANNER */
+.banner{height:300px;background:linear-gradient(rgba(50,0,15,0.65),rgba(50,0,15,0.65)),url("../imagenes_pagina_web/especialidades.jfif") center/cover no-repeat;display:flex;justify-content:center;align-items:center;text-align:center;color:white;padding:25px}
+.banner h2{font-family:"DynaPuff",system-ui;font-size:38px;margin-bottom:15px}
+.banner p{font-size:18px;line-height:1.7}
+.btn{display:inline-block;background:var(--dorado);color:#2b1b10;padding:11px 20px;border-radius:25px;font-weight:bold;margin:5px}
+.btn:hover{filter:brightness(.94)}
+
+section{padding:58px 6%;scroll-margin-top:65px}
+
+/* MENÚ SECUNDARIO DE LA SECCIÓN */
+.section-menu{background:#e94b16;color:#fff;display:flex;justify-content:center;align-items:center;gap:0;padding:0 12px;flex-wrap:wrap}
+.section-menu a{display:block;color:#fff;padding:13px 42px;font-size:1rem;text-align:center;transition:background .2s}
+.section-menu a:hover,.section-menu a:focus{background:#c83b0c;text-decoration:underline;outline:none}
+
+section:nth-of-type(even){background:var(--crema)}
+.container{max-width:1150px;margin:auto}
+.section-title{text-align:center;color:var(--vino);font-size:2rem;margin:0 0 8px}
+.section-intro{text-align:center;max-width:800px;margin:0 auto 30px;color:#666}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.feature-img{width:110%;min-height:380px;max-height:500px;object-fit:cover;border-radius:14px}
+
+.history-content h3{color:var(--vino);font-size:1.35rem}
+.history-content p{line-height:1.9;text-align:justify;margin-bottom:18px}
+.history-content strong{color:var(--vino)}
+
+.history-box{
+ background:white;
+ padding:28px;
+ border-radius:13px;
+ box-shadow:0 4px 18px #0000000d;
+ border:1px solid #eee;
+}
+
+.notice{background:#fff8e9;border-left:4px solid var(--dorado);padding:14px 17px;border-radius:7px;margin:18px 0}
+
+.back{text-align:center;margin-top:35px}
+
+footer{background:var(--oscuro);color:#fff;padding:35px 6% 18px}
+.footer-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
+footer h3{color:#f0c979}
+footer a{text-decoration:underline}
+.small{text-align:center;border-top:1px solid #ffffff30;margin-top:25px;padding-top:15px;font-size:.85rem}
+
+/* MEGA MENÚ INSTITUCIONAL */
+.mega-nav{background:#e6bd70;color:#333;position:sticky;top:0;z-index:30;border-bottom:1px solid #e8e8e8;box-shadow:0 3px 12px #0000000c}
+.mega-nav-inner{max-width:1350px;margin:auto;display:flex;align-items:stretch;justify-content:center;padding:0 12px}
+.mega-nav a,.nav-trigger{font-family:Arial,sans-serif;font-size:.88rem;font-weight:600;color:#333;background:transparent;border:0;border-radius:0;padding:18px 15px;display:flex;align-items:center;gap:7px;white-space:nowrap;cursor:pointer}
+.mega-nav a:hover,.nav-trigger:hover,.nav-item:focus-within>.nav-trigger{color:var(--rojo);background:#fff8f8}
+.nav-trigger span{color:var(--rojo);font-size:1rem}
+.nav-item{position:static;display:flex;align-items:stretch}
+.mega-panel{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;padding:25px max(5%,calc((100% - 1160px)/2));grid-template-columns:1.15fr 1fr 1fr;gap:32px;box-shadow:0 12px 22px #0002;border-top:3px solid var(--rojo);min-height:290px}
+.nav-item:hover>.mega-panel,.nav-item:focus-within>.mega-panel,.nav-item.open>.mega-panel{display:grid}
+.mega-photo{position:relative;min-height:235px;border-radius:8px;overflow:hidden;background:#eee}
+.mega-photo img{width:100%;height:100%;min-height:235px;position:absolute;inset:0;object-fit:cover}
+.mega-photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#000b)}
+.mega-photo div{position:absolute;z-index:1;bottom:18px;left:18px;right:18px;color:white}
+.mega-photo strong{display:block;font-size:1.2rem}
+.mega-photo small{display:block;margin-top:5px;font-size:.85rem}
+.mega-links h3{color:var(--rojo);font-size:1rem;margin:4px 0 12px;border-bottom:1px solid #eee;padding-bottom:9px}
+.mega-links a{display:block;padding:7px 0;font-size:.9rem;font-weight:400;color:#555;white-space:normal}
+.mega-links a:hover{color:var(--rojo);background:none;text-decoration:underline}
+.mega-nav .menu-btn{display:none}
+
+@media(max-width:900px){
+ .mega-nav-inner{justify-content:flex-start;flex-wrap:wrap}
+ .mega-nav a,.nav-trigger{padding:15px 9px;font-size:.82rem}
+ .mega-panel{padding:20px 3%;gap:18px}
+}
+@media(max-width:850px){
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:650px){
+ header{padding:14px 5%;gap:12px}
+ .logo{width:62px;height:62px}
+ .mega-nav .menu-btn{display:block;width:100%;background:var(--oscuro);color:#fff;padding:14px 18px;text-align:left}
+ .mega-nav-inner{display:none;flex-direction:column;align-items:stretch;padding:0}
+ .mega-nav-inner.mobile-open{display:flex}
+ .mega-nav-inner>a,.nav-trigger{width:100%;justify-content:space-between;padding:13px 18px;border-top:1px solid #eee}
+ .nav-item{display:block}
+ .mega-panel{position:static;display:none;grid-template-columns:1fr;gap:12px;padding:14px 18px 18px;box-shadow:none;border-top:1px solid #eee}
+ .nav-item:hover>.mega-panel{display:none}
+ .nav-item.open>.mega-panel,.nav-item:focus-within>.mega-panel{display:grid}
+ .mega-photo{min-height:165px}
+ .mega-photo img{min-height:165px}
+ .mega-links{padding:4px 3px}
+ .hero{min-height:390px}
+ .two-col,.footer-grid{grid-template-columns:1fr}
+ .section-menu{flex-direction:column;align-items:stretch;padding:0}
+ .section-menu a{padding:12px 18px;border-top:1px solid #ffffff40}
+}
+
+
+/* ESTILOS DE FIGURAS PROFESIONALES */
+.education-section{background:#fff}
+.education-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;background:var(--crema);padding:30px;border-radius:16px;margin:35px 0 50px}
+.education-intro-text h3{color:var(--vino);font-size:1.6rem;margin-top:0}
+.education-intro-text p{line-height:1.9;text-align:justify;margin-bottom:15px}
+.education-intro-image img{width:100%;height:310px;object-fit:cover;border-radius:13px;box-shadow:0 5px 18px #0002}
+.education-subtitle{color:var(--vino);text-align:center;font-size:1.8rem;margin:35px 0 10px}
+.education-description{text-align:center;max-width:850px;margin:0 auto 30px;color:#666}
+.education-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:30px}
+.education-card{background:#fff;border:1px solid #eee;border-top:5px solid var(--vino);border-radius:14px;padding:25px 22px;box-shadow:0 5px 18px #0000000d;transition:transform .3s,box-shadow .3s}
+.education-card:hover{transform:translateY(-6px);box-shadow:0 10px 25px #0002}
+.education-icon{width:65px;height:65px;border-radius:50%;margin:0 auto 15px;background:#f3e8e8;display:grid;place-items:center;color:var(--vino);font-size:2rem;border:3px solid var(--dorado)}
+.education-card h3{text-align:center;color:var(--vino);margin:8px 0 14px}
+.education-card p{color:#555;line-height:1.8;text-align:justify}
+.education-card ul{padding-left:20px;color:#555}
+.education-card li{margin-bottom:9px;line-height:1.6}
+.education-card li::marker{color:var(--rojo)}
+.specialties-list{display:flex;flex-direction:column;gap:28px;margin-top:32px}
+.specialty-card{display:grid;grid-template-columns:minmax(260px,36%) 1fr;align-items:stretch;background:#fff;border:1px solid #eee;border-left:6px solid var(--vino);border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #0000000d;transition:transform .3s,box-shadow .3s}
+.specialty-card:hover{transform:translateY(-4px);box-shadow:0 10px 25px #0002}
+.specialty-image{min-height:100%;background:var(--crema)}
+.specialty-image img{display:block;width:100%;height:100%;min-height:330px;object-fit:cover}
+.specialty-content{padding:28px 32px}
+.specialty-content h3{color:var(--vino);font-size:1.55rem;margin:0 0 14px}
+.specialty-content p{color:#555;line-height:1.85;text-align:justify;margin:0 0 13px}
+.specialty-content h4{color:var(--rojo);margin:18px 0 9px}
+.specialty-content ul{padding-left:21px;color:#555;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 22px}
+.specialty-content li{line-height:1.6;padding-left:2px}
+.specialty-content li::marker{color:var(--rojo)}
+@media(max-width:760px){
+  .specialty-card{grid-template-columns:1fr}
+  .specialty-image img{height:240px;min-height:240px}
+  .specialty-content{padding:23px}
+  .specialty-content ul{grid-template-columns:1fr}
+}
+
+.education-info{background:var(--crema);padding:35px;border-radius:15px;margin-top:55px}
+.education-info h2{color:var(--vino);text-align:center;margin-top:0}
+.education-info>p{text-align:center;max-width:850px;margin:15px auto 30px;line-height:1.9}
+.education-values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.education-value{background:white;padding:22px 18px;border-radius:12px;border-bottom:4px solid var(--dorado);box-shadow:0 3px 12px #0000000a}
+.education-value span{display:block;color:var(--rojo);font-size:1.8rem;font-weight:bold}
+.education-value h3{color:var(--vino);margin:8px 0}
+.education-value p{font-size:.92rem;line-height:1.7;color:#666}
+.education-commitment{margin-top:35px;padding:35px;background:linear-gradient(110deg,var(--vino),var(--rojo));color:white;border-radius:15px;text-align:center}
+.education-commitment h2{color:var(--dorado);margin-top:0}
+.education-commitment p{max-width:900px;margin:auto;line-height:1.9}
+@media(max-width:900px){
+ .education-intro{grid-template-columns:1fr}
+ .education-values{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ .education-grid{grid-template-columns:1fr}
+ .education-values{grid-template-columns:1fr}
+ .education-intro,.education-info,.education-commitment{padding:22px}
+ .education-intro-image img{height:230px}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia
+</div>
+
+<!-- ENCABEZADO ORIGINAL -->
+<header id="inicio">
+<img class="logo" src="../imagenes_pagina_web/logocolegio.png" alt="Escudo institucional">
+
+<div class="brand">
+<h1>UNIDAD EDUCATIVA “JAIME ROLDÓS AGUILERA”</h1>
+<p>Formando estudiantes con conocimientos, valores y responsabilidad.</p>
+</div>
+</header>
+
+<!-- MENÚ ORIGINAL -->
+<nav class="mega-nav">
+  <button class="menu-btn" id="mobileMenuBtn" aria-expanded="false">☰ Menú principal</button>
+  <div class="mega-nav-inner">
+    <a class="nav-home" href="../index.html">⌂ Inicio</a>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">La institución <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="../imagenes_pagina_web/colegio.png" alt="Instalaciones educativas">
+          <div><strong>Conoce nuestra institución</strong><small>Historia, identidad y valores que nos representan.</small></div>
+        </div>
+        <div class="mega-links"><h3>Nuestra institución</h3>
+          <a href="../paginas_menu/reseñahistorica.html">Reseña histórica</a>
+          <a href="../paginas_menu/mision_vision.html">Misión y visión</a>
+          <a href="../paginas_menu/valores_institucionales.html">Valores institucionales</a>
+          <a href="../paginas_menu/filosofia_ideario.html">Filosofía e ideario educativo</a>
+          <a href="../paginas_menu/simbolos_institucionales.html">Símbolos institucionales</a>
+          <a href="../paginas_menu/codigo_convivencia.html">Código de convivencia</a>
+        </div>
+        <div class="mega-links"><h3>Comunidad educativa</h3>
+          <a href="../paginas_menu/autoridades.html">Autoridades</a>
+          <a href="../paginas_menu/Personal_docente.html">Personal docente</a>
+          <a href="../paginas_menu/Homenaje_postumo.html">Homenaje postumo</a>
+          <a href="../paginas_menu/Personal_administrativo.html">Personal administrativo</a>
+          <a href="../paginas_menu/departamento_dece.html">Departamento DECE</a>
+          <a href="../paginas_menu/organigrama_institucional.html">Organigrama institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Oferta académica <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Estudiantes en el aula">
+          <div><strong>Formación para el futuro</strong><small>Conoce nuestros niveles y especialidades.</small></div>
+        </div>
+        <div class="mega-links"><h3>Niveles educativos</h3>
+          <a href="../paginas_menu/Educacion_inicial.html">Educación Inicial</a>
+          <a href="../paginas_menu/Educacion_general_basica.html">Educación General Básica</a>
+          <a href="../paginas_menu/Bachillerato_general_unificado.html">Bachillerato General Unificado</a>
+          <a href="../paginas_menu/Bachillerato_tecnico.html">Bachillerato Técnico</a>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="../paginas_menu/Figuras_profesionales.html">Figuras profesionales</a>
+          <a href="../paginas_menu/Perfil_de_ingreso_y_egreso.html">Perfil de ingreso y egreso</a>
+          <a href="../paginas_menu/Plan_de_estudio.html">Plan de estudios</a>
+          <a href="../paginas_menu/Horarios_de_clases.html">Horarios de clases</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Vida escolar <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85" alt="Actividad estudiantil">
+          <div><strong>Aprender y compartir</strong><small>Actividades que fortalecen nuestra comunidad.</small></div>
+        </div>
+        <div class="mega-links"><h3>Actividades</h3>
+          <a href="../paginas_menu/Noticias_institucionales.html">Noticias institucionales</a>
+          <a href="../paginas_menu/Eventos_culturales.html">Eventos culturales</a>
+          <a href="../paginas_menu/Eventos_deportivos.html">Eventos deportivos</a>
+          <a href="../paginas_menu/Ferias_y_casas_abiertas.html">Ferias y casas abiertas</a>
+        </div>
+        <div class="mega-links"><h3>Servicios</h3>
+          <a href="../paginas_menu/Biblioteca.html">Biblioteca</a>
+          <a href="../paginas_menu/Laboratorios.html">Laboratorios</a>
+          <a href="../paginas_menu/Sala_de_computacion.html">Sala de computación</a>
+          <a href="../paginas_menu/Internet_y_apoyo_pedagogico.html">Internet y apoyo pedagógico</a>
+          <a href="../paginas_menu/Bar_escolar.html">Bar escolar</a>
+          <a href="../paginas_menu/Atencion_a_padres_de_familia.html">Atención a padres de familia</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Información <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Recursos educativos">
+          <div><strong>Información para todos</strong><small>Consulta recursos, comunicados y documentos.</small></div>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="../paginas_menu/Calendario_academico.html">Calendario académico</a>
+          <a href="../paginas_menu/Cronograma_evaluaciones.html">Cronograma de evaluaciones</a>
+          <a href="../paginas_menu/Comunicados.html">Comunicados</a>
+          <a href="../paginas_menu/Material_estudio.html">Material de estudio</a>
+        </div>
+        <div class="mega-links"><h3>Documentos y transparencia</h3>
+          <a href="../paginas_menu/Proyecto_Educativo_Institucional.html">Proyecto Educativo Institucional</a>
+          <a href="../paginas_menu/Planificacion_curricular.html">Planificación curricular</a>
+          <a href="../paginas_menu/Rendicion_de_cuentas.html">Rendición de cuentas</a>
+          <a href="../paginas_menu/Gestion_institucional.html">Gestión institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <a class="nav-direct" href="../paginas_menu/Galeria.html">Galería</a>
+    <a class="nav-direct" href="../paginas_menu/Contactos.html">Contactos</a>
+  </div>
+</nav>
+
+<!-- BANNER -->
+<section class="banner">
+    <div>
+        <h2>Figuras profesionales</h2>
+        <p>Conoce las áreas de formación que permiten desarrollar conocimientos, habilidades y capacidades para el futuro académico y profesional.</p>
+    </div>
+</section>
+
+<!-- CONTENIDO DE FIGURAS PROFESIONALES -->
+<section id="figuras-profesionales" class="education-section">
+  <div class="container">
+
+    <h2 class="section-title">Nuestras figuras profesionales</h2>
+    <p class="section-intro">
+      La Unidad Educativa “Jaime Roldós Aguilera” cuenta con cinco áreas de formación
+      que ofrecen a los estudiantes la oportunidad de explorar diferentes campos del
+      conocimiento. Cada figura profesional permite fortalecer habilidades, desarrollar
+      el pensamiento crítico y relacionar los aprendizajes con situaciones de la vida cotidiana.
+    </p>
+
+    <div class="education-intro">
+      <div class="education-intro-text">
+        <h3>Descubrir talentos y construir oportunidades</h3>
+        <p>
+          Las figuras profesionales representan distintas áreas de aprendizaje en las que
+          los estudiantes pueden reconocer sus intereses, fortalecer sus capacidades y
+          adquirir conocimientos que contribuyan a su formación integral.
+        </p>
+        <p>
+          A través de actividades académicas, proyectos y experiencias prácticas, se
+          promueve la creatividad, la responsabilidad, la colaboración y la búsqueda de
+          soluciones ante diferentes situaciones.
+        </p>
+        <p>
+          Estas áreas también permiten que cada estudiante reflexione sobre sus metas,
+          continúe su preparación académica y construya una proyección personal y profesional.
+        </p>
+      </div>
+      <div class="education-intro-image">
+        <img src="../imagenes_pagina_web/especialidades.jfif"
+             alt="Estudiantes desarrollando actividades de aprendizaje práctico">
+      </div>
+    </div>
+
+    <h2 class="education-subtitle">Áreas de formación</h2>
+    <p class="education-description">
+      Cada especialidad aborda conocimientos y actividades propias de su campo,
+      promoviendo el aprendizaje, la iniciativa y el desarrollo de competencias.
+    </p>
+
+    <div class="specialties-list">
+
+      <article class="specialty-card">
+        <div class="specialty-image">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=85" alt="Materiales y experimentos de ciencias en un laboratorio">
+        </div>
+        <div class="specialty-content">
+          <h3>Ciencias Generales</h3>
+          <p>Esta área fortalece la comprensión del mundo natural y social mediante la observación, la investigación y el análisis. Los estudiantes desarrollan curiosidad por conocer cómo ocurren los fenómenos que los rodean, aprenden a formular preguntas y a interpretar información para construir explicaciones fundamentadas. También promueve la relación entre los conocimientos científicos y las situaciones de la vida cotidiana, así como la reflexión sobre el cuidado del ambiente y el bienestar de la comunidad.</p>
+          <p>Durante el proceso de aprendizaje se impulsa el uso de fuentes confiables, la interpretación de datos, el intercambio de ideas y el trabajo colaborativo. Estas experiencias contribuyen a formar estudiantes capaces de analizar diferentes puntos de vista, argumentar sus opiniones y tomar decisiones responsables.</p>
+          <h4>Aprendizajes que se promueven</h4>
+          <ul>
+              <li>Observación, exploración e investigación.</li>
+              <li>Comprensión de fenómenos naturales y sociales.</li>
+              <li>Interpretación de información y datos.</li>
+              <li>Pensamiento crítico y resolución de problemas.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="specialty-card">
+        <div class="specialty-image">
+          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1000&q=85" alt="Instalación y componentes de un sistema eléctrico">
+        </div>
+        <div class="specialty-content">
+          <h3>Electricidad</h3>
+          <p>La especialidad de Electricidad permite conocer los principios que explican el funcionamiento de los sistemas eléctricos y sus aplicaciones en distintos espacios. A través de contenidos teóricos y actividades de aprendizaje, los estudiantes se familiarizan con magnitudes eléctricas, componentes, simbología y representación de circuitos. Se busca que comprendan la importancia de la energía eléctrica en la vida diaria y en el desarrollo de la sociedad.</p>
+          <p>La formación también destaca la planificación, la lectura de esquemas, el reconocimiento de materiales y el uso responsable de los recursos. La seguridad constituye un aspecto fundamental: toda actividad práctica debe realizarse con orientación docente, normas de prevención y condiciones adecuadas.</p>
+          <h4>Aprendizajes que se promueven</h4>
+          <ul>
+              <li>Principios y magnitudes eléctricas básicas.</li>
+              <li>Reconocimiento de materiales y componentes.</li>
+              <li>Lectura de esquemas y circuitos.</li>
+              <li>Prevención de riesgos y uso responsable de la energía.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="specialty-card">
+        <div class="specialty-image">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85" alt="Componentes tecnológicos y electrónicos de una computadora">
+        </div>
+        <div class="specialty-content">
+          <h3>Informática</h3>
+          <p>Informática se orienta al desarrollo de conocimientos y habilidades para utilizar la tecnología de manera creativa, crítica y responsable. Esta área acerca a los estudiantes al funcionamiento de los equipos informáticos, las herramientas digitales y los principios que permiten organizar, procesar y comunicar información. Además, favorece la comprensión de cómo la tecnología puede apoyar el aprendizaje y ayudar a resolver necesidades de la vida cotidiana.</p>
+          <p>Mediante actividades y proyectos, los estudiantes pueden fortalecer el pensamiento lógico, la organización de información, la creación de contenidos digitales y la comprensión de nociones de programación. También se promueve la ciudadanía digital, el respeto a la información y el uso seguro de los recursos tecnológicos.</p>
+          <h4>Aprendizajes que se promueven</h4>
+          <ul>
+              <li>Manejo de equipos y herramientas digitales.</li>
+              <li>Organización y procesamiento de información.</li>
+              <li>Fundamentos de programación y pensamiento lógico.</li>
+              <li>Creatividad, seguridad y responsabilidad digital.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="specialty-card">
+        <div class="specialty-image">
+          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=85" alt="Motor de un vehículo en un taller automotriz">
+        </div>
+        <div class="specialty-content">
+          <h3>Mecánica Automotriz</h3>
+          <p>Mecánica Automotriz se relaciona con el estudio de los vehículos y de los sistemas que intervienen en su funcionamiento. Los estudiantes conocen de manera progresiva los componentes principales de un automóvil y comprenden la función que cumplen dentro del conjunto. Esta formación permite aproximarse a conceptos de motores, transmisión, frenos, dirección y sistemas eléctricos del vehículo.</p>
+          <p>También se fomenta la observación de señales de funcionamiento, la identificación de posibles necesidades de mantenimiento y la importancia de seguir procedimientos adecuados. El orden, la responsabilidad, el cuidado de las herramientas y la prevención de riesgos son principios esenciales en cualquier entorno de aprendizaje automotriz.</p>
+          <h4>Aprendizajes que se promueven</h4>
+          <ul>
+              <li>Reconocimiento de componentes y sistemas del vehículo.</li>
+              <li>Principios generales de funcionamiento del motor.</li>
+              <li>Conceptos de revisión y mantenimiento preventivo.</li>
+              <li>Organización, cuidado de herramientas y seguridad.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="specialty-card">
+        <div class="specialty-image">
+          <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1000&q=85" alt="Maquinaria y procesos de producción industrial">
+        </div>
+        <div class="specialty-content">
+          <h3>Mecánica Industrial</h3>
+          <p>La especialidad de Mecánica Industrial introduce a los estudiantes en el conocimiento de máquinas, herramientas, materiales y procesos que forman parte de diferentes actividades productivas. Permite comprender cómo se diseñan, elaboran y ensamblan piezas, así como la importancia de las medidas, la precisión y la planificación en los trabajos técnicos.</p>
+          <p>El aprendizaje impulsa la interpretación de representaciones y planos, el reconocimiento de materiales y la comprensión de procesos de fabricación. Asimismo, fortalece la capacidad para trabajar de manera ordenada, colaborar en equipo y valorar la calidad, el mantenimiento de los equipos y el cumplimiento de normas de seguridad.</p>
+          <h4>Aprendizajes que se promueven</h4>
+          <ul>
+              <li>Reconocimiento de materiales, máquinas y herramientas.</li>
+              <li>Interpretación básica de planos y medidas.</li>
+              <li>Conocimiento de procesos de fabricación y ensamblaje.</li>
+              <li>Precisión, calidad, trabajo en equipo y seguridad.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+
+
+    <div class="education-info">
+      <h2>Habilidades que se fortalecen</h2>
+      <p>
+        Independientemente del área elegida, la formación busca desarrollar capacidades
+        que acompañen a los estudiantes en sus estudios, proyectos y vida diaria.
+      </p>
+
+      <div class="education-values">
+        <div class="education-value">
+          <span>01</span>
+          <h3>Conocimiento</h3>
+          <p>Comprender conceptos y aplicarlos en diferentes situaciones de aprendizaje.</p>
+        </div>
+        <div class="education-value">
+          <span>02</span>
+          <h3>Creatividad</h3>
+          <p>Proponer ideas, explorar alternativas y buscar soluciones.</p>
+        </div>
+        <div class="education-value">
+          <span>03</span>
+          <h3>Colaboración</h3>
+          <p>Compartir responsabilidades y trabajar respetuosamente con otras personas.</p>
+        </div>
+        <div class="education-value">
+          <span>04</span>
+          <h3>Responsabilidad</h3>
+          <p>Actuar con compromiso, organización y cuidado en cada actividad.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+<div class="footer-grid">
+
+<div>
+<h3>Unidad Educativa “Jaime Roldós Aguilera”</h3>
+<p>Educación, valores y excelencia para construir un mejor futuro.</p>
+</div>
+
+<div>
+<h3>Enlaces rápidos</h3>
+<p><a href="../index.html">Inicio</a></p>
+<p><a href="../paginas_menu/reseñahistorica.html">Reseña histórica</a></p>
+<p><a href="../paginas_menu/Galeria.html">Galería</a></p>
+</div>
+
+<div>
+<h3>Contacto</h3>
+<p>Santo Domingo de los Tsáchilas, Ecuador</p>
+<p>3756-209 / 3758-566</p>
+<p>uejaimeroldosaguilera@hotmail.com</p>
+</div>
+
+</div>
+
+<div class="small">
+© 2026 Unidad Educativa “Jaime Roldós Aguilera”. Sitio web demostrativo académico.
+</div>
+</footer>
+
+<script>
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const megaNavInner = document.querySelector('.mega-nav-inner');
+
+mobileMenuBtn.addEventListener('click', () => {
+const opened = megaNavInner.classList.toggle('mobile-open');
+mobileMenuBtn.setAttribute('aria-expanded', opened);
+});
+
+document.querySelectorAll('.nav-trigger').forEach(trigger => {
+trigger.addEventListener('click', () => {
+const item = trigger.closest('.nav-item');
+const wasOpen = item.classList.contains('open');
+
+document.querySelectorAll('.nav-item.open').forEach(openItem => {
+openItem.classList.remove('open');
+openItem.querySelector('.nav-trigger').setAttribute('aria-expanded','false');
+});
+
+if (!wasOpen) {
+item.classList.add('open');
+trigger.setAttribute('aria-expanded','true');
+}
+});
+});
+
+document.querySelectorAll('.mega-panel a').forEach(link => {
+link.addEventListener('click', () => {
+document.querySelectorAll('.nav-item.open').forEach(item => item.classList.remove('open'));
+megaNavInner.classList.remove('mobile-open');
+mobileMenuBtn.setAttribute('aria-expanded','false');
+});
+});
+
+document.addEventListener('click', event => {
+if (!event.target.closest('.mega-nav')) {
+document.querySelectorAll('.nav-item.open').forEach(item => item.classList.remove('open'));
+}
+});
+</script>
+
+</body>
+</html>

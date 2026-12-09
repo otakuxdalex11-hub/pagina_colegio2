@@ -1,0 +1,1002 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Símbolos provincial| Unidad Educativa Jaime Roldós Aguilera</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --vino:#6D0019;
+  --rojo:#A11226;
+  --oscuro:#2E2E2E;
+  --crema:#f7f4f2;
+  --texto:#292929;
+  --blanco:#fff;
+  --dorado:#e6bd70;
+}
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--texto);
+  background:#fff;
+  line-height:1.6
+}
+
+a{color:inherit;text-decoration:none}
+
+.topbar{
+  background:var(--oscuro);
+  color:#fff;
+  text-align:center;
+  padding:8px 15px;
+  font-size:.88rem
+}
+
+header{
+  background:linear-gradient(110deg,var(--vino),var(--rojo));
+  color:#fff;
+  padding:18px 5%;
+  display:flex;
+  align-items:center;
+  gap:18px
+}
+
+.logo{
+  width:82px;
+  height:82px;
+  border-radius:50%;
+  object-fit:contain;
+  background:#fff;
+  padding:5px
+}
+
+.brand{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  flex:1
+}
+
+.brand h1{
+  font-family:"DynaPuff",cursive;
+  font-size:clamp(1.3rem,2.5vw,2rem);
+  font-weight:600;
+  margin:0;
+  line-height:1.3;
+  letter-spacing:1px
+}
+
+.brand p{
+  margin:5px 0 0;
+  font-size:.92rem
+}
+
+/* MENÚ INSTITUCIONAL */
+
+.mega-nav{
+  background:#e6bd70;
+  color:#333;
+  position:sticky;
+  top:0;
+  z-index:30;
+  border-bottom:1px solid #e8e8e8;
+  box-shadow:0 3px 12px #0000000c
+}
+
+.mega-nav-inner{
+  max-width:1350px;
+  margin:auto;
+  display:flex;
+  align-items:stretch;
+  justify-content:center;
+  padding:0 12px
+}
+
+.mega-nav a,.nav-trigger{
+  font-family:Arial,sans-serif;
+  font-size:.88rem;
+  font-weight:600;
+  color:#333;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:18px 15px;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  white-space:nowrap;
+  cursor:pointer
+}
+
+.mega-nav a:hover,.nav-trigger:hover,
+.nav-item:focus-within>.nav-trigger{
+  color:var(--rojo);
+  background:#fff8f8
+}
+
+.nav-trigger span{
+  color:var(--rojo);
+  font-size:1rem
+}
+
+.nav-item{
+  position:static;
+  display:flex;
+  align-items:stretch
+}
+
+.mega-panel{
+  display:none;
+  position:absolute;
+  left:0;
+  right:0;
+  top:100%;
+  background:#fff;
+  padding:25px max(5%,calc((100% - 1160px)/2));
+  grid-template-columns:1.15fr 1fr 1fr;
+  gap:32px;
+  box-shadow:0 12px 22px #0002;
+  border-top:3px solid var(--rojo);
+  min-height:290px
+}
+
+.nav-item:hover>.mega-panel,
+.nav-item:focus-within>.mega-panel,
+.nav-item.open>.mega-panel{
+  display:grid
+}
+
+.mega-photo{
+  position:relative;
+  min-height:235px;
+  border-radius:8px;
+  overflow:hidden;
+  background:#eee
+}
+
+.mega-photo img{
+  width:100%;
+  height:100%;
+  min-height:235px;
+  position:absolute;
+  inset:0;
+  object-fit:cover
+}
+
+.mega-photo:after{
+  content:"";
+  position:absolute;
+  inset:35% 0 0;
+  background:linear-gradient(transparent,#000b)
+}
+
+.mega-photo div{
+  position:absolute;
+  z-index:1;
+  bottom:18px;
+  left:18px;
+  right:18px;
+  color:white
+}
+
+.mega-photo strong{
+  display:block;
+  font-size:1.2rem
+}
+
+.mega-photo small{
+  display:block;
+  margin-top:5px;
+  font-size:.85rem
+}
+
+.mega-links h3{
+  color:var(--rojo);
+  font-size:1rem;
+  margin:4px 0 12px;
+  border-bottom:1px solid #eee;
+  padding-bottom:9px
+}
+
+.mega-links a{
+  display:block;
+  padding:7px 0;
+  font-size:.9rem;
+  font-weight:400;
+  color:#555;
+  white-space:normal
+}
+
+.mega-links a:hover{
+  color:var(--rojo);
+  background:none;
+  text-decoration:underline
+}
+
+.mega-nav .menu-btn{display:none}
+
+/* BANNER */
+
+.banner{
+  height:300px;
+  background:
+  linear-gradient(rgba(50,0,15,.65),rgba(50,0,15,.65)),
+  url("../imagenes_pagina_web/simbolos.jpeg")
+  center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding:25px
+}
+
+.banner h2{
+  font-family:"DynaPuff",system-ui;
+  font-size:38px;
+  margin-bottom:15px
+}
+
+.banner p{
+  font-size:18px;
+  line-height:1.7
+}
+
+/* CONTENIDO */
+
+section{
+  padding:58px 6%;
+  scroll-margin-top:65px
+}
+
+section:nth-of-type(even){
+  background:var(--crema)
+}
+
+.container{
+  max-width:1150px;
+  margin:auto
+}
+
+.section-title{
+  text-align:center;
+  color:var(--vino);
+  font-size:2rem;
+  margin:0 0 8px
+}
+
+.section-intro{
+  text-align:center;
+  max-width:800px;
+  margin:0 auto 35px;
+  color:#666
+}
+
+/* MENÚ SECUNDARIO DE SÍMBOLOS */
+.section-menu{
+  background:#e94b16;
+  color:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:0;
+  padding:0 12px;
+  flex-wrap:wrap
+}
+.section-menu a{
+  display:block;
+  color:#fff;
+  padding:13px 42px;
+  font-size:1rem;
+  text-align:center;
+  transition:background .2s
+}
+.section-menu a:hover,.section-menu a:focus{
+  background:#c83b0c;
+  text-decoration:underline;
+  outline:none
+}
+
+/* TARJETAS DE SÍMBOLOS */
+
+.symbol-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:30px;
+  margin-top:35px
+}
+
+.symbol-card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 5px 20px #00000010;
+  border:1px solid #eee;
+  transition:transform .3s,box-shadow .3s
+}
+
+.symbol-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px #00000018
+}
+
+.symbol-img{
+  width:100%;
+  height:290px;
+  object-fit:contain;
+  padding:20px;
+  background:#fff
+}
+
+.symbol-content{
+  padding:25px 28px
+}
+
+.symbol-content h3{
+  color:var(--vino);
+  font-size:1.5rem;
+  margin:0 0 12px;
+  text-align:center
+}
+
+.symbol-content p{
+  text-align:justify;
+  line-height:1.9;
+  color:#555
+}
+
+.symbol-label{
+  display:block;
+  text-align:center;
+  color:var(--rojo);
+  font-weight:bold;
+  margin-bottom:12px;
+  font-size:.9rem
+}
+
+/* HIMNO */
+
+.himno-box{
+  background:white;
+  border-radius:15px;
+  padding:35px;
+  box-shadow:0 5px 20px #0000000d;
+  max-width:850px;
+  margin:35px auto 0;
+  border-top:5px solid var(--dorado);
+  text-align:center
+}
+
+.himno-box h3{
+  color:var(--vino);
+  font-size:1.7rem;
+  margin-top:0
+}
+
+.himno-box p{
+  line-height:2;
+  color:#555
+}
+
+.himno-img{
+  width:100%;
+  max-width:500px;
+  max-height:280px;
+  object-fit:contain;
+  margin:15px auto;
+  display:block
+}
+
+.notice{
+  background:#fff8e9;
+  border-left:4px solid var(--dorado);
+  padding:15px 18px;
+  border-radius:7px;
+  margin-top:25px;
+  text-align:justify
+}
+
+/* FRASE FINAL */
+
+.identity{
+  background:linear-gradient(110deg,var(--vino),var(--rojo));
+  color:white;
+  text-align:center;
+  padding:45px 25px;
+  border-radius:15px;
+  margin-top:40px
+}
+
+.identity h3{
+  font-family:"DynaPuff",cursive;
+  font-size:1.6rem;
+  margin-top:0
+}
+
+.identity p{
+  max-width:750px;
+  margin:auto;
+  line-height:1.8
+}
+
+/* PIE DE PÁGINA */
+
+footer{
+  background:var(--oscuro);
+  color:#fff;
+  padding:35px 6% 18px
+}
+
+.footer-grid{
+  max-width:1150px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:25px
+}
+
+footer h3{color:#f0c979}
+
+footer a{text-decoration:underline}
+
+.small{
+  text-align:center;
+  border-top:1px solid #ffffff30;
+  margin-top:25px;
+  padding-top:15px;
+  font-size:.85rem
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+  .mega-nav-inner{
+    justify-content:flex-start;
+    flex-wrap:wrap
+  }
+
+  .mega-nav a,.nav-trigger{
+    padding:15px 9px;
+    font-size:.82rem
+  }
+
+  .mega-panel{
+    padding:20px 3%;
+    gap:18px
+  }
+}
+
+@media(max-width:850px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:650px){
+  header{
+    padding:14px 5%;
+    gap:12px
+  }
+
+  .logo{
+    width:62px;
+    height:62px
+  }
+
+  .mega-nav .menu-btn{
+    display:block;
+    width:100%;
+    background:var(--oscuro);
+    color:#fff;
+    padding:14px 18px;
+    text-align:left;
+    border:0
+  }
+
+  .mega-nav-inner{
+    display:none;
+    flex-direction:column;
+    align-items:stretch;
+    padding:0
+  }
+
+  .mega-nav-inner.mobile-open{display:flex}
+
+  .mega-nav-inner>a,.nav-trigger{
+    width:100%;
+    justify-content:space-between;
+    padding:13px 18px;
+    border-top:1px solid #eee
+  }
+
+  .nav-item{display:block}
+
+  .mega-panel{
+    position:static;
+    display:none;
+    grid-template-columns:1fr;
+    gap:12px;
+    padding:14px 18px 18px;
+    box-shadow:none;
+    border-top:1px solid #eee
+  }
+
+  .nav-item:hover>.mega-panel{display:none}
+
+  .nav-item.open>.mega-panel,
+  .nav-item:focus-within>.mega-panel{display:grid}
+
+  .mega-photo{min-height:165px}
+  .mega-photo img{min-height:165px}
+
+  .section-menu{flex-direction:column;align-items:stretch;padding:0}\n  .section-menu a{padding:12px 18px;border-top:1px solid #ffffff40}\n  .symbol-grid,.footer-grid{
+    grid-template-columns:1fr
+  }
+
+  .banner{height:260px}
+
+  .banner h2{font-size:29px}
+
+  .symbol-img{height:240px}
+
+  .himno-box{padding:23px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- BARRA SUPERIOR -->
+<div class="topbar">
+Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia
+</div>
+
+<!-- ENCABEZADO ORIGINAL -->
+<header id="inicio">
+<img class="logo" src="../imagenes_pagina_web/logocolegio.png" alt="Escudo institucional">
+
+<div class="brand">
+<h1>UNIDAD EDUCATIVA “JAIME ROLDÓS AGUILERA”</h1>
+<p>Formando estudiantes con conocimientos, valores y responsabilidad.</p>
+</div>
+</header>
+
+<!-- MENÚ ORIGINAL -->
+<nav class="mega-nav">
+
+<button class="menu-btn" id="mobileMenuBtn" aria-expanded="false">
+☰ Menú principal
+</button>
+
+<div class="mega-nav-inner">
+
+<a class="nav-home" href="../index.html">⌂ Inicio</a>
+
+<div class="nav-item">
+<button class="nav-trigger" aria-expanded="false">La institución <span>⌄</span></button>
+
+<div class="mega-panel">
+
+<div class="mega-photo">
+<img src="../imagenes_pagina_web/colegio.png" alt="Instalaciones educativas">
+<div>
+<strong>Conoce nuestra institución</strong>
+<small>Historia, identidad y valores que nos representan.</small>
+</div>
+</div>
+
+<div class="mega-links">
+<h3>Nuestra institución</h3>
+<a href="../paginas_menu/reseñahistorica.html">Reseña histórica</a>
+<a href="../paginas_menu/mision_vision.html">Misión y visión</a>
+<a href="../paginas_menu/valores_institucionales.html">Valores institucionales</a>
+<a href="../paginas_menu/filosofia_ideario.html">Filosofía e ideario educativo</a>
+<a href="../paginas_menu/simbolos_institucionales.html">Símbolos institucionales</a>
+<a href="../paginas_menu/codigo_convivencia.html">Código de convivencia</a>
+</div>
+
+<div class="mega-links">
+<h3>Comunidad educativa</h3>
+<a href="../paginas_menu/autoridades.html">Autoridades</a>
+<a href="../paginas_menu/Personal_docente.html">Personal docente</a>
+<a href="../paginas_menu/Homenaje_postumo.html">Homenaje postumo</a>
+<a href="../paginas_menu/Personal_administrativo.html">Personal administrativo</a>
+<a href="../paginas_menu/departamento_dece.html">Departamento DECE</a>
+<a href="../paginas_menu/organigrama_institucional.html">Organigrama institucional</a>
+</div>
+
+</div>
+</div>
+
+<div class="nav-item">
+<button class="nav-trigger" aria-expanded="false">Oferta académica <span>⌄</span></button>
+
+<div class="mega-panel">
+
+<div class="mega-photo">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Estudiantes en el aula">
+<div><strong>Formación para el futuro</strong><small>Conoce nuestros niveles y especialidades.</small></div>
+</div>
+        <div class="mega-links"><h3>Niveles educativos</h3>
+          <a href="../paginas_menu/Educacion_inicial.html">Educación Inicial</a>
+          <a href="../paginas_menu/Educacion_general_basica.html">Educación General Básica</a>
+          <a href="../paginas_menu/Bachillerato_general_unificado.html">Bachillerato General Unificado</a>
+          <a href="../paginas_menu/Bachillerato_tecnico.html">Bachillerato Técnico</a>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="../paginas_menu/Figuras_profesionales.html">Figuras profesionales</a>
+          <a href="../paginas_menu/Perfil_de_ingreso_y_egreso.html">Perfil de ingreso y egreso</a>
+          <a href="../paginas_menu/Plan_de_estudio.html">Plan de estudios</a>
+          <a href="../paginas_menu/Horarios_de_clases.html">Horarios de clases</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Vida escolar <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85" alt="Actividad estudiantil">
+          <div><strong>Aprender y compartir</strong><small>Actividades que fortalecen nuestra comunidad.</small></div>
+        </div>
+        <div class="mega-links"><h3>Actividades</h3>
+          <a href="../paginas_menu/Noticias_institucionales.html">Noticias institucionales</a>
+          <a href="../paginas_menu/Eventos_culturales.html">Eventos culturales</a>
+          <a href="../paginas_menu/Eventos_deportivos.html">Eventos deportivos</a>
+          <a href="../paginas_menu/Ferias_y_casas_abiertas.html">Ferias y casas abiertas</a>
+        </div>
+        <div class="mega-links"><h3>Servicios</h3>
+          <a href="../paginas_menu/Biblioteca.html">Biblioteca</a>
+          <a href="../paginas_menu/Laboratorios.html">Laboratorios</a>
+          <a href="../paginas_menu/Sala_de_computacion.html">Sala de computación</a>
+          <a href="../paginas_menu/Internet_y_apoyo_pedagogico.html">Internet y apoyo pedagógico</a>
+          <a href="../paginas_menu/Bar_escolar.html">Bar escolar</a>
+          <a href="../paginas_menu/Atencion_a_padres_de_familia.html">Atención a padres de familia</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Información <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Recursos educativos">
+          <div><strong>Información para todos</strong><small>Consulta recursos, comunicados y documentos.</small></div>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="../paginas_menu/Calendario_academico.html">Calendario académico</a>
+          <a href="../paginas_menu/Cronograma_evaluaciones.html">Cronograma de evaluaciones</a>
+          <a href="../paginas_menu/Comunicados.html">Comunicados</a>
+          <a href="../paginas_menu/Material_estudio.html">Material de estudio</a>
+        </div>
+        <div class="mega-links"><h3>Documentos y transparencia</h3>
+          <a href="../paginas_menu/Proyecto_Educativo_Institucional.html">Proyecto Educativo Institucional</a>
+          <a href="../paginas_menu/Planificacion_curricular.html">Planificación curricular</a>
+          <a href="../paginas_menu/Rendicion_de_cuentas.html">Rendición de cuentas</a>
+          <a href="../paginas_menu/Gestion_institucional.html">Gestión institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <a class="nav-direct" href="../paginas_menu/Galeria.html">Galería</a>
+    <a class="nav-direct" href="../paginas_menu/Contactos.html">Contactos</a>
+  </div>
+</nav>
+
+<!-- BANNER ORIGINAL: MISMA IMAGEN Y ESTILO -->
+<section class="banner">
+<div>
+<h2>Símbolos Institucionales</h2>
+<p>Emblemas que representan nuestra identidad, historia, valores y sentido de pertenencia.</p>
+</div>
+</section>
+
+<!-- MENÚ SECUNDARIO: NIVELES DE SÍMBOLOS -->
+<nav class="section-menu" aria-label="Menú de símbolos">
+  <a href="../paginas_menu/simbolos_institucionales.html" aria-current="page">Institucional</a>
+  <a href="../paginas_menu/cantonal.html">Cantonal</a>
+  <a href="../paginas_menu/provincial.html">Provincial</a>
+  <a href="../paginas_menu/nacional.html">Nacional</a>
+</nav>
+
+<!-- INTRODUCCIÓN -->
+<section>
+<div class="container">
+
+<h2 class="section-title">Símbolos Nacional del Ecuador</h2>
+
+<p class="section-intro">
+Los símbolos nacionales del Ecuador representan la historia, la identidad, la cultura y los valores de nuestro país. Son emblemas que nos llenan de orgullo y nos recuerdan las luchas, los sacrificios y los acontecimientos que dieron origen a nuestra nación.
+
+Los principales símbolos patrios son la Bandera Nacional, el Escudo de Armas y el Himno Nacional, cada uno con un significado especial que refleja nuestra libertad, unidad y amor por la patria.
+
+Conocer y respetar nuestros símbolos es valorar nuestras raíces, fortalecer nuestra identidad ecuatoriana y mantener vivo el orgullo de pertenecer a esta hermosa nación.
+</p>
+</div>
+</section>
+
+<!-- ESCUDO Y BANDERA -->
+<section>
+<div class="container">
+<div class="symbol-grid">
+
+<!-- ESCUDO -->
+<div class="symbol-card">
+
+<img class="symbol-img"
+src="../imagenes_pagina_web/escudo_nacional.jpeg" alt="Escudo nacional">
+
+<div class="symbol-content">
+<span class="symbol-label">SÍMBOLO NACIONAL</span>
+<h3>El Escudo</h3>
+<p>
+El Escudo Nacional del Ecuador representa la historia, la libertad, la riqueza natural y la identidad de nuestro país.<br>
+Sus principales elementos son:<br>
+- Cóndor: representa la fuerza, el valor y la libertad.<br>
+- Sol de oro: simboliza la luz y los meses importantes de la historia ecuatoriana.<br>
+- Chimborazo: representa la grandeza de los Andes ecuatorianos.<br>
+- Río Guayas: simboliza la riqueza natural y agrícola del Ecuador.<br>
+- Barco a vapor: representa el comercio y la navegación.<br>
+- Palma: simboliza la paz.<br>
+- Laurel: representa la gloria y los triunfos.<br>
+- Banderas tricolores: representan la identidad y la unidad nacional.<br>
+- Hacha y fasces consulares: representan la dignidad y autoridad de la República.<br>
+</p>
+
+</div>
+</div>
+
+<!-- BANDERA -->
+<div class="symbol-card">
+<img class="symbol-img"
+src="../imagenes_pagina_web/bandera_nacional.jpeg" alt="Bandera nacional">
+<div class="symbol-content">
+<span class="symbol-label">SÍMBOLO NACIONAL</span>
+<h3>La Bandera</h3>
+<p>
+La Bandera Nacional representa la identidad, la historia, la libertad y la unidad de todos los ecuatorianos.Está formada por tres franjas horizontales de diferentes colores.<br>
+Sus principales significados son:<br>
+- Amarillo: representa la riqueza del suelo ecuatoriano, sus recursos naturales y la abundancia.<br>
+- Azul: representa el océano, el cielo ecuatoriano y los ríos.<br>
+- Rojo: representa la sangre derramada por los héroes que lucharon por la independencia y la libertad.<br>
+- Franja amarilla: ocupa la mitad superior de la bandera.<br>
+- Franjas azul y roja: ocupan cada una una cuarta parte de la bandera.<br>
+</p>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HIMNO PROVINCIAL -->
+<section>
+<div class="container">
+<div class="himno-box">
+<h3>Himno Nacional</h3>
+<img class="himno-img" src="../imagenes_pagina_web/himno.jfif" alt="Representación del himno provincial">
+
+<p>
+El Himno Nacional del Ecuador, conocido como "¡Salve, oh Patria!",
+es uno de los principales símbolos patrios. Su letra expresa el
+amor a la patria, la libertad, el valor y el sacrificio de los
+héroes que lucharon por la independencia del Ecuador.<br><br>
+
+<strong>Sus principales características son:</strong><br>
+
+- Autor de la letra: Juan León Mera Martínez.<br>
+- Autor de la música: Antonio Neumane Marno.<br>
+- Año de creación de la letra: 1865.<br>
+- Año de oficialización: 1948.<br>
+- Día del Himno Nacional: 26 de noviembre.<br><br>
+
+<strong>Significado:</strong><br>
+
+- Libertad: representa la lucha por conseguir la independencia.<br>
+- Patriotismo: expresa el amor y respeto hacia el Ecuador.<br>
+- Valentía: recuerda el sacrificio de los héroes nacionales.<br>
+- Unidad: fortalece la identidad y unión de los ecuatorianos.<br>
+- Historia: recuerda las batallas y acontecimientos que dieron origen a nuestra nación.<br><br>
+</p>
+</div>
+
+<!-- ESPACIO PARA LA LETRA DEL HIMNO -->
+<div class="himno-box">
+
+<h3>Letra del Himno</h3>
+
+<p>
+<p><center>CORO<br>
+Salve oh Patria, ¡mil veces!<BR>
+¡Oh Patria! ¡Gloria a ti! ¡Gloria a ti!<BR>
+Ya tu pecho, tu pecho rebosa.<BR>
+Gozo y paz, ya tu pecho rebosa;<BR>
+y tu frente, tu frente radiosa,<BR>
+más que el sol contemplamos lucir.<BR>
+Y tu frente, tu frente radiosa,<BR>
+más que el sol contemplamos lucir.<BR><BR>
+
+ESTROFAS<BR>
+
+I<BR>
+
+Indignados tus hijos del yugo<BR>
+que te impuso la ibérica audacia,<BR>
+de la injusta y horrenda desgracia<BR>
+que pesaba fatal sobre ti,<BR>
+santa voz a los cielos alzaron<BR>,
+voz de noble y sin par juramento,<BR>
+de vengarte del monstruo sangriento,<BR>
+de romper ese yugo servil.<BR><BR>
+
+
+
+II<BR>
+
+Los primeros los hijos del suelo<BR>
+que, soberbio; el Pichincha decora<BR>
+te aclamaron por siempre señora<BR>
+y vertieron su sangre por ti.<BR>
+Dios miró y aceptó el holocausto,<BR>
+y esa sangre fue germen fecundo<BR>
+de otros héroes que, atónito, el mundo<BR>
+vio en tu torno a millares surgir.<BR><BR>
+
+
+III<BR><BR>
+
+De estos héroes al brazo de hierro<BR>
+nada tuvo invencible la tierra,<BR>
+y del valle a la altísima sierra<BR>
+se escuchaba el fragor de la lid;<BR>
+tras la lid la victoria volaba,<BR>
+libertad tras el triunfo venía,<BR>
+y al león destrozado se oía<BR>
+de impotencia y despecho rugir.<BR><BR>
+
+
+IV<BR><BR>
+
+Cedió al fin la fiereza española,<BR>
+y hoy, oh Patria, tu libre existencia<BR>
+es la noble y magnífica herencia<BR>
+que nos dio, el heroísmo feliz;<BR>
+de las manos paternas la hubimos,<BR>
+nadie intente arrancárnosla ahora,<BR>
+ni nuestra ira excitar vengadora<BR>
+quiera, necio o audaz, contra sí.<BR><BR>
+
+
+V<BR><BR>
+
+
+Nadie, oh Patria, lo intente. Las sombras<BR>
+de tus héroes gloriosos nos miran,<BR>
+y el valor y el orgullo que inspiran<BR>
+son augurios de triunfos por ti.<BR>
+Venga el hierro y el plomo fulmíneo,<BR>
+que a la idea de guerra y venganza<BR>
+se despierta la heroica pujanza<BR>
+que hizo al fiero español sucumbir.<BR><BR>
+
+
+VI<BR><BR>
+
+Y si nuevas cadenas prepara<BR>
+la injusticia de bárbara suerte,<BR>
+gran Pichincha! prevén tú la muerte<BR>
+de la Patria y sus hijos al fin;<BR>
+Hunde al punto en tus hondas entrañas<BR>
+cuanto existe en tu tierra el tirano<BR>
+huelle solo cenizas y en vano<BR>
+busque rastro de ser junto a ti.<br></center></p>
+<br>
+<strong>Autor de la música:</strong> Antonio Neumane.<br>
+<strong>Autor de la letra:</strong> Juan León Mera.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- PIE DE PÁGINA ORIGINAL -->
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>Unidad Educativa “Jaime Roldós Aguilera”</h3>
+<p>Educación, valores y excelencia para construir un mejor futuro.</p>
+</div>
+
+<div>
+<h3>Enlaces rápidos</h3>
+  <p><a href="../index.html">Inicio</a></p>
+  <p><a href="../paginas_menu/reseñahistorica.html">Reseña histórica</a></p>
+  <p><a href="../paginas_menu/Galeria.html">Galería</a></p>
+</div>
+
+<div>
+<h3>Contacto</h3>
+<p>Santo Domingo de los Tsáchilas, Ecuador</p>
+<p>3756-209 / 3758-566</p>
+<p>uejaimeroldosaguilera@hotmail.com</p>
+</div>
+
+</div>
+
+<div class="small">
+© 2026 Unidad Educativa “Jaime Roldós Aguilera”. Sitio web demostrativo académico.
+</div>
+
+</footer>
+
+<!-- SCRIPT DEL MENÚ ORIGINAL -->
+<script>
+
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const megaNavInner = document.querySelector('.mega-nav-inner');
+
+mobileMenuBtn.addEventListener('click', () => {
+const opened = megaNavInner.classList.toggle('mobile-open');
+mobileMenuBtn.setAttribute('aria-expanded', opened);
+});
+
+document.querySelectorAll('.nav-trigger').forEach(trigger => {
+
+trigger.addEventListener('click', () => {
+
+const item = trigger.closest('.nav-item');
+const wasOpen = item.classList.contains('open');
+
+document.querySelectorAll('.nav-item.open').forEach(openItem => {
+openItem.classList.remove('open');
+openItem.querySelector('.nav-trigger').setAttribute('aria-expanded','false');
+});
+
+if (!wasOpen) {
+item.classList.add('open');
+trigger.setAttribute('aria-expanded','true');
+}
+
+});
+
+});
+
+document.querySelectorAll('.mega-panel a').forEach(link => {
+
+link.addEventListener('click', () => {
+
+document.querySelectorAll('.nav-item.open').forEach(item => {
+item.classList.remove('open');
+});
+
+megaNavInner.classList.remove('mobile-open');
+mobileMenuBtn.setAttribute('aria-expanded','false');
+
+});
+
+});
+
+document.addEventListener('click', event => {
+
+if (!event.target.closest('.mega-nav')) {
+document.querySelectorAll('.nav-item.open').forEach(item => {
+item.classList.remove('open');
+});
+}
+
+});
+
+</script>
+
+</body>
+</html>

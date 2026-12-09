@@ -1,0 +1,513 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cronograma de evaluaciones | Unidad Educativa Jaime Roldós Aguilera</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --vino:#6D0019; --rojo:#A11226; --oscuro:#2E2E2E;
+  --crema:#f7f4f2; --texto:#292929; --blanco:#fff; --dorado:#e6bd70;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--texto);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.topbar{background:var(--oscuro);color:#fff;text-align:center;padding:8px 15px;font-size:.88rem}
+header{background:linear-gradient(110deg,var(--vino),var(--rojo));color:#fff;padding:18px 5%;display:flex;align-items:center;gap:18px}
+.logo{width:82px;height:82px;border-radius:50%;object-fit:contain;background:#fff;padding:5px}
+.brand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;flex:1}
+.brand h1 {font-family: "DynaPuff", cursive;font-size: clamp(1.3rem, 2.5vw, 2rem);font-weight: 600;margin: 0;line-height: 1.3;text-align: center;letter-spacing: 1px}
+.brand p{margin:5px 0 0;font-size:.92rem;text-align:center}
+
+nav{background:var(--oscuro);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 10px #0002}
+.nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:0 12px}
+nav a{display:block;padding:14px 13px;font-size:.9rem;transition:.2s}
+nav a:hover,nav a:focus{background:var(--rojo);outline:none}
+
+.hero{min-height:440px;background:linear-gradient(#0007,#0007),url("../imagenes_pagina_web/colegio.png") center/cover;display:grid;place-items:center;text-align:center;color:white;padding:50px 20px}
+
+/* BANNER */
+.banner{height:300px;background:linear-gradient(rgba(50,0,15,0.65),rgba(50,0,15,0.65)),url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173') center/cover no-repeat;display:flex;justify-content:center;align-items:center;text-align:center;color:white;padding:25px}
+.banner h2{font-family:"DynaPuff",system-ui;font-size:38px;margin-bottom:15px}
+.banner p{font-size:18px;line-height:1.7}
+.btn{display:inline-block;background:var(--dorado);color:#2b1b10;padding:11px 20px;border-radius:25px;font-weight:bold;margin:5px}
+.btn:hover{filter:brightness(.94)}
+
+section{padding:58px 6%;scroll-margin-top:65px}
+
+/* MENÚ SECUNDARIO DE LA SECCIÓN */
+.section-menu{background:#e94b16;color:#fff;display:flex;justify-content:center;align-items:center;gap:0;padding:0 12px;flex-wrap:wrap}
+.section-menu a{display:block;color:#fff;padding:13px 42px;font-size:1rem;text-align:center;transition:background .2s}
+.section-menu a:hover,.section-menu a:focus{background:#c83b0c;text-decoration:underline;outline:none}
+
+section:nth-of-type(even){background:var(--crema)}
+.container{max-width:1150px;margin:auto}
+.section-title{text-align:center;color:var(--vino);font-size:2rem;margin:0 0 8px}
+.section-intro{text-align:center;max-width:800px;margin:0 auto 30px;color:#666}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.feature-img{width:110%;min-height:380px;max-height:500px;object-fit:cover;border-radius:14px}
+
+.history-content h3{color:var(--vino);font-size:1.35rem}
+.history-content p{line-height:1.9;text-align:justify;margin-bottom:18px}
+.history-content strong{color:var(--vino)}
+
+.history-box{
+ background:white;
+ padding:28px;
+ border-radius:13px;
+ box-shadow:0 4px 18px #0000000d;
+ border:1px solid #eee;
+}
+
+.notice{background:#fff8e9;border-left:4px solid var(--dorado);padding:14px 17px;border-radius:7px;margin:18px 0}
+
+.back{text-align:center;margin-top:35px}
+
+footer{background:var(--oscuro);color:#fff;padding:35px 6% 18px}
+.footer-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
+footer h3{color:#f0c979}
+footer a{text-decoration:underline}
+.small{text-align:center;border-top:1px solid #ffffff30;margin-top:25px;padding-top:15px;font-size:.85rem}
+
+/* MEGA MENÚ INSTITUCIONAL */
+.mega-nav{background:#e6bd70;color:#333;position:sticky;top:0;z-index:30;border-bottom:1px solid #e8e8e8;box-shadow:0 3px 12px #0000000c}
+.mega-nav-inner{max-width:1350px;margin:auto;display:flex;align-items:stretch;justify-content:center;padding:0 12px}
+.mega-nav a,.nav-trigger{font-family:Arial,sans-serif;font-size:.88rem;font-weight:600;color:#333;background:transparent;border:0;border-radius:0;padding:18px 15px;display:flex;align-items:center;gap:7px;white-space:nowrap;cursor:pointer}
+.mega-nav a:hover,.nav-trigger:hover,.nav-item:focus-within>.nav-trigger{color:var(--rojo);background:#fff8f8}
+.nav-trigger span{color:var(--rojo);font-size:1rem}
+.nav-item{position:static;display:flex;align-items:stretch}
+.mega-panel{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;padding:25px max(5%,calc((100% - 1160px)/2));grid-template-columns:1.15fr 1fr 1fr;gap:32px;box-shadow:0 12px 22px #0002;border-top:3px solid var(--rojo);min-height:290px}
+.nav-item:hover>.mega-panel,.nav-item:focus-within>.mega-panel,.nav-item.open>.mega-panel{display:grid}
+.mega-photo{position:relative;min-height:235px;border-radius:8px;overflow:hidden;background:#eee}
+.mega-photo img{width:100%;height:100%;min-height:235px;position:absolute;inset:0;object-fit:cover}
+.mega-photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#000b)}
+.mega-photo div{position:absolute;z-index:1;bottom:18px;left:18px;right:18px;color:white}
+.mega-photo strong{display:block;font-size:1.2rem}
+.mega-photo small{display:block;margin-top:5px;font-size:.85rem}
+.mega-links h3{color:var(--rojo);font-size:1rem;margin:4px 0 12px;border-bottom:1px solid #eee;padding-bottom:9px}
+.mega-links a{display:block;padding:7px 0;font-size:.9rem;font-weight:400;color:#555;white-space:normal}
+.mega-links a:hover{color:var(--rojo);background:none;text-decoration:underline}
+.mega-nav .menu-btn{display:none}
+
+@media(max-width:900px){
+ .mega-nav-inner{justify-content:flex-start;flex-wrap:wrap}
+ .mega-nav a,.nav-trigger{padding:15px 9px;font-size:.82rem}
+ .mega-panel{padding:20px 3%;gap:18px}
+}
+@media(max-width:850px){
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:650px){
+ header{padding:14px 5%;gap:12px}
+ .logo{width:62px;height:62px}
+ .mega-nav .menu-btn{display:block;width:100%;background:var(--oscuro);color:#fff;padding:14px 18px;text-align:left}
+ .mega-nav-inner{display:none;flex-direction:column;align-items:stretch;padding:0}
+ .mega-nav-inner.mobile-open{display:flex}
+ .mega-nav-inner>a,.nav-trigger{width:100%;justify-content:space-between;padding:13px 18px;border-top:1px solid #eee}
+ .nav-item{display:block}
+ .mega-panel{position:static;display:none;grid-template-columns:1fr;gap:12px;padding:14px 18px 18px;box-shadow:none;border-top:1px solid #eee}
+ .nav-item:hover>.mega-panel{display:none}
+ .nav-item.open>.mega-panel,.nav-item:focus-within>.mega-panel{display:grid}
+ .mega-photo{min-height:165px}
+ .mega-photo img{min-height:165px}
+ .mega-links{padding:4px 3px}
+ .hero{min-height:390px}
+ .two-col,.footer-grid{grid-template-columns:1fr}
+ .section-menu{flex-direction:column;align-items:stretch;padding:0}
+ .section-menu a{padding:12px 18px;border-top:1px solid #ffffff40}
+}
+
+/* ESTILOS DE CONTENIDO ACADÉMICO */
+.events-section{background:#fff}
+.events-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;background:var(--crema);padding:30px;border-radius:16px;margin:35px 0 50px}
+.events-intro h3{color:var(--vino);font-size:1.6rem;margin-top:0}
+.events-intro p{line-height:1.9;text-align:justify;margin-bottom:15px}
+.events-intro-image img{width:100%;height:310px;object-fit:cover;border-radius:13px;box-shadow:0 5px 18px #0002}
+.events-subtitle{color:var(--vino);text-align:center;font-size:1.8rem;margin:35px 0 10px}
+.events-description{text-align:center;max-width:850px;margin:0 auto 30px;color:#666}
+.events-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:30px}
+.event-card{background:#fff;border:1px solid #eee;border-top:5px solid var(--vino);border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #0000000d;transition:transform .3s,box-shadow .3s}
+.event-card:hover{transform:translateY(-6px);box-shadow:0 10px 25px #0002}
+.event-card img{width:100%;height:190px;object-fit:cover;display:block}
+.event-card-content{padding:22px}
+.event-card h3{color:var(--vino);margin:0 0 10px;font-size:1.2rem}
+.event-card p{color:#555;line-height:1.8;text-align:justify;margin:0}
+.events-info{background:var(--crema);padding:35px;border-radius:15px;margin-top:55px}
+.events-info h2{color:var(--vino);text-align:center;margin-top:0}
+.events-info>p{text-align:center;max-width:850px;margin:15px auto 30px;line-height:1.9}
+.events-values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.events-value{background:white;padding:22px 18px;border-radius:12px;border-bottom:4px solid var(--dorado);box-shadow:0 3px 12px #0000000a}
+.events-value span{display:block;color:var(--rojo);font-size:1.8rem;font-weight:bold}
+.events-value h3{color:var(--vino);margin:8px 0}
+.events-value p{font-size:.92rem;line-height:1.7;color:#666}
+.events-commitment{margin-top:35px;padding:35px;background:linear-gradient(110deg,var(--vino),var(--rojo));color:white;border-radius:15px;text-align:center}
+.events-commitment h2{color:var(--dorado);margin-top:0}
+.events-commitment p{max-width:900px;margin:auto;line-height:1.9}
+@media(max-width:900px){
+ .events-intro{grid-template-columns:1fr}
+ .events-values{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ .events-grid{grid-template-columns:1fr}
+ .events-values{grid-template-columns:1fr}
+ .events-intro,.events-info,.events-commitment{padding:22px}
+ .events-intro-image img{height:230px}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia
+</div>
+
+<!-- ENCABEZADO ORIGINAL -->
+<header id="inicio">
+<img class="logo" src="../imagenes_pagina_web/logocolegio.png" alt="Escudo institucional">
+
+<div class="brand">
+<h1>UNIDAD EDUCATIVA “JAIME ROLDÓS AGUILERA”</h1>
+<p>Formando estudiantes con conocimientos, valores y responsabilidad.</p>
+</div>
+</header>
+
+<!-- MENÚ ORIGINAL -->
+<nav class="mega-nav">
+  <button class="menu-btn" id="mobileMenuBtn" aria-expanded="false">☰ Menú principal</button>
+  <div class="mega-nav-inner">
+    <a class="nav-home" href="../index.html">⌂ Inicio</a>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">La institución <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="../imagenes_pagina_web/colegio.png" alt="Instalaciones educativas">
+          <div><strong>Conoce nuestra institución</strong><small>Historia, identidad y valores que nos representan.</small></div>
+        </div>
+        <div class="mega-links"><h3>Nuestra institución</h3>
+          <a href="../paginas_menu/reseñahistorica.html">Reseña histórica</a>
+          <a href="../paginas_menu/mision_vision.html">Misión y visión</a>
+          <a href="../paginas_menu/valores_institucionales.html">Valores institucionales</a>
+          <a href="../paginas_menu/filosofia_ideario.html">Filosofía e ideario educativo</a>
+          <a href="../paginas_menu/simbolos_institucionales.html">Símbolos institucionales</a>
+          <a href="../paginas_menu/codigo_convivencia.html">Código de convivencia</a>
+        </div>
+        <div class="mega-links"><h3>Comunidad educativa</h3>
+          <a href="../paginas_menu/autoridades.html">Autoridades</a>
+          <a href="../paginas_menu/Personal_docente.html">Personal docente</a>
+          <a href="../paginas_menu/Homenaje_postumo.html">Homenaje postumo</a>
+          <a href="../paginas_menu/Personal_administrativo.html">Personal administrativo</a>
+          <a href="../paginas_menu/departamento_dece.html">Departamento DECE</a>
+          <a href="../paginas_menu/organigrama_institucional.html">Organigrama institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Oferta académica <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Estudiantes en el aula">
+          <div><strong>Formación para el futuro</strong><small>Conoce nuestros niveles y especialidades.</small></div>
+        </div>
+        <div class="mega-links"><h3>Niveles educativos</h3>
+          <a href="../paginas_menu/Educacion_inicial.html">Educación Inicial</a>
+          <a href="../paginas_menu/Educacion_general_basica.html">Educación General Básica</a>
+          <a href="../paginas_menu/Bachillerato_general_unificado.html">Bachillerato General Unificado</a>
+          <a href="../paginas_menu/Bachillerato_tecnico.html">Bachillerato Técnico</a>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="../paginas_menu/Figuras_profesionales.html">Figuras profesionales</a>
+          <a href="../paginas_menu/Perfil_de_ingreso_y_egreso.html">Perfil de ingreso y egreso</a>
+          <a href="../paginas_menu/Plan_de_estudio.html">Plan de estudios</a>
+          <a href="../paginas_menu/Horarios_de_clases.html">Horarios de clases</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Vida escolar <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85" alt="Actividad estudiantil">
+          <div><strong>Aprender y compartir</strong><small>Actividades que fortalecen nuestra comunidad.</small></div>
+        </div>
+        <div class="mega-links"><h3>Actividades</h3>
+          <a href="../paginas_menu/Noticias_institucionales.html">Noticias institucionales</a>
+          <a href="../paginas_menu/Eventos_culturales.html">Eventos culturales</a>
+          <a href="../paginas_menu/Eventos_deportivos.html">Eventos deportivos</a>
+          <a href="../paginas_menu/Ferias_y_casas_abiertas.html">Ferias y casas abiertas</a>
+        </div>
+        <div class="mega-links"><h3>Servicios</h3>
+          <a href="../paginas_menu/Biblioteca.html">Biblioteca</a>
+          <a href="../paginas_menu/Laboratorios.html">Laboratorios</a>
+          <a href="../paginas_menu/Sala_de_computacion.html">Sala de computación</a>
+          <a href="../paginas_menu/Internet_y_apoyo_pedagogico.html">Internet y apoyo pedagógico</a>
+          <a href="../paginas_menu/Bar_escolar.html">Bar escolar</a>
+          <a href="../paginas_menu/Atencion_a_padres_de_familia.html">Atención a padres de familia</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Información <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Recursos educativos">
+          <div><strong>Información para todos</strong><small>Consulta recursos, comunicados y documentos.</small></div>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="../paginas_menu/Calendario_academico.html">Calendario académico</a>
+          <a href="../paginas_menu/Cronograma_evaluaciones.html">Cronograma de evaluaciones</a>
+          <a href="../paginas_menu/Comunicados.html">Comunicados</a>
+          <a href="../paginas_menu/Material_estudio.html">Material de estudio</a>
+        </div>
+        <div class="mega-links"><h3>Documentos y transparencia</h3>
+          <a href="../paginas_menu/Proyecto_Educativo_Institucional.html">Proyecto Educativo Institucional</a>
+          <a href="../paginas_menu/Planificacion_curricular.html">Planificación curricular</a>
+          <a href="../paginas_menu/Rendicion_de_cuentas.html">Rendición de cuentas</a>
+          <a href="../paginas_menu/Gestion_institucional.html">Gestión institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <a class="nav-direct" href="../paginas_menu/Galeria.html">Galería</a>
+    <a class="nav-direct" href="../paginas_menu/Contactos.html">Contactos</a>
+  </div>
+</nav>
+
+<!-- BANNER -->
+<section class="banner">
+  <div>
+    <h2>Cronograma de evaluaciones</h2>
+    <p>Información y orientación sobre los procesos de evaluación académica.</p>
+  </div>
+</section>
+
+<!-- MENÚ SECUNDARIO -->
+<div class="section-menu" aria-label="Menú de información académica">
+  <a href="Calendario_academico.html">Calendario académico</a>
+  <a href="Cronograma_evaluaciones.html">Cronograma de evaluaciones</a>
+  <a href="Comunicados.html">Comunicados</a>
+  <a href="Material_estudio.html">Material de estudio</a>
+</div>
+
+<!-- CONTENIDO DE CRONOGRAMA DE EVALUACIONES -->
+<section id="cronograma-evaluaciones" class="events-section">
+  <div class="container">
+
+    <h2 class="section-title">Organización de los procesos de evaluación</h2>
+    <p class="section-intro">
+      El cronograma de evaluaciones orienta a los estudiantes y a sus familias
+      sobre la planificación de las actividades mediante las cuales se valoran
+      los aprendizajes alcanzados durante el año lectivo.
+    </p>
+
+    <div class="events-intro">
+      <div>
+        <h3>Evaluar para acompañar el aprendizaje</h3>
+        <p>
+          En la Unidad Educativa “Jaime Roldós Aguilera”, la evaluación forma parte
+          del proceso educativo y permite conocer los avances, fortalezas y necesidades
+          de aprendizaje de los estudiantes. Por medio de diferentes actividades,
+          los docentes recopilan información para brindar orientación y retroalimentación.
+        </p>
+        <p>
+          La planificación de las evaluaciones ayuda a que los estudiantes organicen
+          su tiempo de estudio, revisen los contenidos trabajados en clase y cumplan
+          responsablemente con las actividades propuestas por cada docente.
+        </p>
+      </div>
+      <div class="events-intro-image">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=85"
+             alt="Estudiante organizando sus actividades de estudio">
+      </div>
+    </div>
+
+    <h2 class="events-subtitle">Tipos de actividades de evaluación</h2>
+    <p class="events-description">
+      A lo largo del proceso de enseñanza y aprendizaje pueden desarrollarse
+      distintas actividades para valorar la comprensión de los contenidos y
+      el desarrollo de destrezas.
+    </p>
+
+    <div class="events-grid">
+      <article class="event-card">
+        <div class="event-card-content">
+          <h3>Evaluaciones escritas</h3>
+          <p>
+            Permiten comprobar la comprensión de los temas estudiados mediante
+            preguntas, ejercicios, problemas y actividades relacionadas con
+            los contenidos de cada asignatura.
+          </p>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-card-content">
+          <h3>Actividades prácticas</h3>
+          <p>
+            Valoran la aplicación de conocimientos y destrezas por medio de
+            ejercicios, experimentos, demostraciones y tareas prácticas
+            individuales o grupales.
+          </p>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-card-content">
+          <h3>Proyectos y trabajos grupales</h3>
+          <p>
+            Favorecen la investigación, la creatividad, la colaboración y la
+            presentación de resultados sobre temas desarrollados en las
+            diferentes áreas de aprendizaje.
+          </p>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-card-content">
+          <h3>Tareas y actividades individuales</h3>
+          <p>
+            Ayudan a reforzar los conocimientos trabajados en clase y permiten
+            observar el nivel de responsabilidad, comprensión y autonomía
+            de cada estudiante.
+          </p>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-card-content">
+          <h3>Exposiciones y presentaciones</h3>
+          <p>
+            Permiten comunicar ideas, explicar contenidos y demostrar la
+            comprensión de un tema mediante presentaciones orales, recursos
+            visuales y otros materiales de apoyo.
+          </p>
+        </div>
+      </article>
+
+      <article class="event-card">
+        <div class="event-card-content">
+          <h3>Retroalimentación y refuerzo</h3>
+          <p>
+            Son espacios para revisar los resultados, aclarar dudas y fortalecer
+            los aprendizajes que requieren mayor atención con el acompañamiento
+            de los docentes.
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <div class="events-info">
+      <h2>Recomendaciones para prepararse</h2>
+      <p>
+        Una buena preparación requiere constancia, organización y participación
+        activa en las clases. Estas recomendaciones pueden ayudar a afrontar
+        las evaluaciones con responsabilidad.
+      </p>
+      <div class="events-values">
+        <div class="events-value">
+          <span>01</span>
+          <h3>Revisar los temas</h3>
+          <p>Repasar apuntes, cuadernos, libros y materiales proporcionados por los docentes.</p>
+        </div>
+        <div class="events-value">
+          <span>02</span>
+          <h3>Organizar el tiempo</h3>
+          <p>Distribuir las horas de estudio y evitar dejar la preparación para el último momento.</p>
+        </div>
+        <div class="events-value">
+          <span>03</span>
+          <h3>Resolver las dudas</h3>
+          <p>Consultar a los docentes y solicitar orientación cuando algún contenido no esté claro.</p>
+        </div>
+        <div class="events-value">
+          <span>04</span>
+          <h3>Cumplir con responsabilidad</h3>
+          <p>Asistir puntualmente y presentar las actividades solicitadas dentro de los plazos establecidos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+<div class="footer-grid">
+
+<div>
+<h3>Unidad Educativa “Jaime Roldós Aguilera”</h3>
+<p>Educación, valores y excelencia para construir un mejor futuro.</p>
+</div>
+
+<div>
+<h3>Enlaces rápidos</h3>
+<p><a href="../index.html">Inicio</a></p>
+<p><a href="../paginas_menu/reseñahistorica.html">Reseña histórica</a></p>
+<p><a href="../paginas_menu/Galeria.html">Galería</a></p>
+</div>
+
+<div>
+<h3>Contacto</h3>
+<p>Santo Domingo de los Tsáchilas, Ecuador</p>
+<p>3756-209 / 3758-566</p>
+<p>uejaimeroldosaguilera@hotmail.com</p>
+</div>
+
+</div>
+
+<div class="small">
+© 2026 Unidad Educativa “Jaime Roldós Aguilera”. Sitio web demostrativo académico.
+</div>
+</footer>
+
+<script>
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const megaNavInner = document.querySelector('.mega-nav-inner');
+
+mobileMenuBtn.addEventListener('click', () => {
+const opened = megaNavInner.classList.toggle('mobile-open');
+mobileMenuBtn.setAttribute('aria-expanded', opened);
+});
+
+document.querySelectorAll('.nav-trigger').forEach(trigger => {
+trigger.addEventListener('click', () => {
+const item = trigger.closest('.nav-item');
+const wasOpen = item.classList.contains('open');
+
+document.querySelectorAll('.nav-item.open').forEach(openItem => {
+openItem.classList.remove('open');
+openItem.querySelector('.nav-trigger').setAttribute('aria-expanded','false');
+});
+
+if (!wasOpen) {
+item.classList.add('open');
+trigger.setAttribute('aria-expanded','true');
+}
+});
+});
+
+document.querySelectorAll('.mega-panel a').forEach(link => {
+link.addEventListener('click', () => {
+document.querySelectorAll('.nav-item.open').forEach(item => item.classList.remove('open'));
+megaNavInner.classList.remove('mobile-open');
+mobileMenuBtn.setAttribute('aria-expanded','false');
+});
+});
+
+document.addEventListener('click', event => {
+if (!event.target.closest('.mega-nav')) {
+document.querySelectorAll('.nav-item.open').forEach(item => item.classList.remove('open'));
+}
+});
+</script>
+
+</body>
+</html>

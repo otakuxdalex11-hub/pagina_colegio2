@@ -1,0 +1,375 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Página institucional de la Unidad Educativa Jaime Roldós Aguilera, Santo Domingo de los Tsáchilas, Ecuador.">
+<title>Unidad Educativa Jaime Roldós Aguilera</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --vino:#6D0019; --rojo:#A11226; --oscuro:#2E2E2E;
+  --crema:#f7f4f2; --texto:#292929; --blanco:#fff; --dorado:#e6bd70;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--texto);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.topbar{background:var(--oscuro);color:#fff;text-align:center;padding:8px 15px;font-size:.88rem}
+header{background:linear-gradient(110deg,var(--vino),var(--rojo));color:#fff;padding:18px 5%;display:flex;align-items:center;gap:18px}
+.logo{width:82px;height:82px;border-radius:50%;object-fit:contain;background:#fff;padding:5px}
+.brand {display: flex;flex-direction: column;align-items: center;justify-content: center;text-align: center;flex: 1}
+.brand h1 {font-family: "DynaPuff", cursive;font-size: clamp(1.3rem, 2.5vw, 2rem);font-weight: 600;margin: 0;line-height: 1.3;text-align: center;letter-spacing: 1px}
+.brand p {margin: 5px 0 0;font-size: .92rem;text-align: center}
+nav{background:var(--oscuro);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 10px #0002}
+.nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:0 12px}
+nav a{display:block;padding:14px 13px;font-size:.9rem;transition:.2s}
+nav a:hover,nav a:focus{background:var(--rojo);outline:none}
+.hero{min-height:440px;background:linear-gradient(#0007,#0007),url("imagenes_pagina_web/colegio.png") center/cover;display:grid;place-items:center;text-align:center;color:white;padding:50px 20px}
+.hero-content{max-width:850px}
+.hero h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;margin:0 0 15px;text-shadow:0 2px 8px #0008}
+.hero p{font-size:1.15rem;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--dorado);color:#2b1b10;padding:11px 20px;border-radius:25px;font-weight:bold;margin:5px}
+.btn:hover{filter:brightness(.94)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1150px;margin:-35px auto 35px;padding:0 18px;position:relative}
+.quick a{background:#fff;padding:19px 14px;border-radius:12px;box-shadow:0 5px 22px #00000015;text-align:center;font-weight:bold}
+.quick span{display:block;font-size:1.6rem;margin-bottom:5px}
+section{padding:58px 6%;scroll-margin-top:65px}
+section:nth-of-type(even){background:var(--crema)}
+.container{max-width:1150px;margin:auto}
+.section-title{font-family:"DynaPuff", cursive;text-align:center;color:var(--vino);font-size:2.2rem;font-weight:600;margin:0 0 15px;letter-spacing:1px;position:relative;padding-bottom:12px}
+.section-title::after{content:"";display:block;width:90px;height:4px;background:var(--dorado);margin:12px auto 0;border-radius:10px}
+.section-intro{text-align:center;max-width:800px;margin:0 auto 30px;color:#666}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:13px;padding:22px;box-shadow:0 4px 18px #0000000d;border:1px solid #eee}
+.card h3{color:var(--vino);margin:0 0 8px}
+.card p:last-child{margin-bottom:0}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:9px;margin-bottom:12px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.feature-img{width:100%;min-height:280px;max-height:380px;object-fit:cover;border-radius:14px}
+ul.clean{padding-left:20px}
+.tag{display:inline-block;background:#f4e5e8;color:var(--vino);padding:5px 10px;border-radius:20px;font-size:.82rem;margin:3px}
+.notice{background:#fff8e9;border-left:4px solid var(--dorado);padding:14px 17px;border-radius:7px;margin:18px 0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.doc-link{display:block;padding:12px 15px;border:1px solid #eee;border-radius:8px;margin:9px 0;background:#fff}
+.doc-link:hover{border-color:var(--rojo);color:var(--rojo)}
+form{display:grid;gap:12px}
+input,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:7px;font:inherit}
+textarea{min-height:120px;resize:vertical}
+button{background:var(--vino);color:white;border:0;padding:12px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
+button:hover{background:var(--rojo)}
+footer{background:var(--oscuro);color:#fff;padding:35px 6% 18px}
+.footer-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
+footer h3{color:#f0c979}
+footer a{text-decoration:underline}
+.small{text-align:center;border-top:1px solid #ffffff30;margin-top:25px;padding-top:15px;font-size:.85rem}
+.menu-btn{display:none;background:var(--oscuro);color:#fff;border:0;width:100%;text-align:left;padding:13px 18px;border-radius:0}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.quick{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){
+ header{padding:14px 5%;gap:12px}.logo{width:62px;height:62px}
+ .menu-btn{display:block} .nav-inner{display:none;align-items:stretch;flex-direction:column}.nav-inner.open{display:flex}
+ nav a{padding:11px 18px;border-top:1px solid #ffffff18}
+ .hero{min-height:390px}.grid,.two-col,.gallery,.footer-grid{grid-template-columns:1fr}
+ section{padding:44px 5%}.quick{margin-top:-20px}
+ .gallery img{height:230px}
+}
+
+/* MEGA MENÚ INSTITUCIONAL */
+.mega-nav{background:#e6bd70;color:#333;position:sticky;top:0;z-index:30;border-bottom:1px solid #e8e8e8;box-shadow:0 3px 12px #0000000c}
+.mega-nav-inner{max-width:1350px;margin:auto;display:flex;align-items:stretch;justify-content:center;padding:0 12px}
+.mega-nav a,.nav-trigger{font-family:Arial,sans-serif;font-size:.88rem;font-weight:600;color:#333;background:transparent;border:0;border-radius:0;padding:18px 15px;display:flex;align-items:center;gap:7px;white-space:nowrap;cursor:pointer}
+.mega-nav a:hover,.nav-trigger:hover,.nav-item:focus-within>.nav-trigger{color:var(--rojo);background:#fff8f8}
+.nav-trigger span{color:var(--rojo);font-size:1rem}
+.nav-item{position:static;display:flex;align-items:stretch}
+.mega-panel{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;padding:25px max(5%,calc((100% - 1160px)/2));grid-template-columns:1.15fr 1fr 1fr;gap:32px;box-shadow:0 12px 22px #0002;border-top:3px solid var(--rojo);min-height:290px}
+.nav-item:hover>.mega-panel,.nav-item:focus-within>.mega-panel,.nav-item.open>.mega-panel{display:grid}
+.mega-photo{position:relative;min-height:235px;border-radius:8px;overflow:hidden;background:#eee}
+.mega-photo img{width:100%;height:100%;min-height:235px;position:absolute;inset:0;object-fit:cover}
+.mega-photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#000b)}
+.mega-photo div{position:absolute;z-index:1;bottom:18px;left:18px;right:18px;color:white}
+.mega-photo strong{display:block;font-size:1.2rem}
+.mega-photo small{display:block;margin-top:5px;font-size:.85rem}
+.mega-links h3{color:var(--rojo);font-size:1rem;margin:4px 0 12px;border-bottom:1px solid #eee;padding-bottom:9px}
+.mega-links a{display:block;padding:7px 0;font-size:.9rem;font-weight:400;color:#555;white-space:normal}
+.mega-links a:hover{color:var(--rojo);background:none;text-decoration:underline}
+.mega-nav .menu-btn{display:none}
+@media(max-width:900px){
+ .mega-nav-inner{justify-content:flex-start;flex-wrap:wrap}
+ .mega-nav a,.nav-trigger{padding:15px 9px;font-size:.82rem}
+ .mega-panel{padding:20px 3%;gap:18px}
+}
+@media(max-width:650px){
+ .mega-nav .menu-btn{display:block;width:100%;background:var(--oscuro);color:#fff;padding:14px 18px;text-align:left}
+ .mega-nav-inner{display:none;flex-direction:column;align-items:stretch;padding:0}
+ .mega-nav-inner.mobile-open{display:flex}
+ .mega-nav-inner>a,.nav-trigger{width:100%;justify-content:space-between;padding:13px 18px;border-top:1px solid #eee}
+ .nav-item{display:block}
+ .mega-panel{position:static;display:none;grid-template-columns:1fr;gap:12px;padding:14px 18px 18px;box-shadow:none;border-top:1px solid #eee}
+ .nav-item:hover>.mega-panel{display:none}
+ .nav-item.open>.mega-panel,.nav-item:focus-within>.mega-panel{display:grid}
+ .mega-photo{min-height:165px}
+ .mega-photo img{min-height:165px}
+ .mega-links{padding:4px 3px}
+}
+
+</style>
+</head>
+<body>
+<div class="topbar">Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia</div>
+<header id="inicio">
+  <img class="logo" src="imagenes_pagina_web/logocolegio.png" alt="Escudo institucional">
+<div class="brand">
+     <h1>UNIDAD EDUCATIVA “JAIME ROLDÓS AGUILERA”</h1>
+    <p>Formando estudiantes con conocimientos, valores y responsabilidad.</p>
+  </div>
+</header>
+
+<nav class="mega-nav">
+  <button class="menu-btn" id="mobileMenuBtn" aria-expanded="false">☰ Menú principal</button>
+  <div class="mega-nav-inner">
+    <a class="nav-home" href="index.html">⌂ Inicio</a>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">La institución <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="imagenes_pagina_web/colegio.png" alt="Instalaciones educativas">
+          <div><strong>Conoce nuestra institución</strong><small>Historia, identidad y valores que nos representan.</small></div>
+        </div>
+        <div class="mega-links"><h3>Nuestra institución</h3>
+          <a href="paginas_menu/reseñahistorica.html">Reseña histórica</a>
+          <a href="paginas_menu/mision_vision.html">Misión y visión</a>
+          <a href="paginas_menu/valores_institucionales.html">Valores institucionales</a>
+          <a href="paginas_menu/filosofia_ideario.html">Filosofía e ideario educativo</a>
+          <a href="paginas_menu/simbolos_institucionales.html">Símbolos institucionales</a>
+          <a href="paginas_menu/codigo_convivencia.html">Código de convivencia</a>
+        </div>
+        <div class="mega-links"><h3>Comunidad educativa</h3>
+          <a href="paginas_menu/autoridades.html">Autoridades</a>
+          <a href="paginas_menu/Personal_docente.html">Personal docente</a>
+          <a href="paginas_menu/Homenaje_postumo.html">Homenaje postumo</a>
+          <a href="paginas_menu/Personal_administrativo.html">Personal administrativo</a>
+          <a href="paginas_menu/departamento_dece.html">Departamento DECE</a>
+          <a href="paginas_menu/organigrama_institucional.html">Organigrama institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Oferta académica <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Estudiantes en el aula">
+          <div><strong>Formación para el futuro</strong><small>Conoce nuestros niveles y especialidades.</small></div>
+        </div>
+        <div class="mega-links"><h3>Niveles educativos</h3>
+          <a href="paginas_menu/Educacion_inicial.html">Educación Inicial</a>
+          <a href="paginas_menu/Educacion_general_basica.html">Educación General Básica</a>
+          <a href="paginas_menu/Bachillerato_general_unificado.html">Bachillerato General Unificado</a>
+          <a href="paginas_menu/Bachillerato_tecnico.html">Bachillerato Técnico</a>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="paginas_menu/Figuras_profesionales.html">Figuras profesionales</a>
+          <a href="paginas_menu/Perfil_de_ingreso_y_egreso.html">Perfil de ingreso y egreso</a>
+          <a href="paginas_menu/Plan_de_estudio.html">Plan de estudios</a>
+          <a href="paginas_menu/Horarios_de_clases.html">Horarios de clases</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Vida escolar <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85" alt="Actividad estudiantil">
+          <div><strong>Aprender y compartir</strong><small>Actividades que fortalecen nuestra comunidad.</small></div>
+        </div>
+        <div class="mega-links"><h3>Actividades</h3>
+          <a href="paginas_menu/Noticias_institucionales.html">Noticias institucionales</a>
+          <a href="paginas_menu/Eventos_culturales.html">Eventos culturales</a>
+          <a href="paginas_menu/Eventos_deportivos.html">Eventos deportivos</a>
+          <a href="paginas_menu/Ferias_y_casas_abiertas.html">Ferias y casas abiertas</a>
+        </div>
+        <div class="mega-links"><h3>Servicios</h3>
+          <a href="paginas_menu/Biblioteca.html">Biblioteca</a>
+          <a href="paginas_menu/Laboratorios.html">Laboratorios</a>
+          <a href="paginas_menu/Sala_de_computacion.html">Sala de computación</a>
+          <a href="paginas_menu/Internet_y_apoyo_pedagogico.html">Internet y apoyo pedagógico</a>
+          <a href="paginas_menu/Bar_escolar.html">Bar escolar</a>
+          <a href="paginas_menu/Atencion_a_padres_de_familia.html">Atención a padres de familia</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-item">
+      <button class="nav-trigger" aria-expanded="false">Información <span>⌄</span></button>
+      <div class="mega-panel">
+        <div class="mega-photo">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Recursos educativos">
+          <div><strong>Información para todos</strong><small>Consulta recursos, comunicados y documentos.</small></div>
+        </div>
+        <div class="mega-links"><h3>Información académica</h3>
+          <a href="paginas_menu/Calendario_academico.html">Calendario académico</a>
+          <a href="paginas_menu/Cronograma_evaluaciones.html">Cronograma de evaluaciones</a>
+          <a href="paginas_menu/Comunicados.html">Comunicados</a>
+          <a href="paginas_menu/Material_estudio.html">Material de estudio</a>
+<a href="https://juntos.educacion.gob.ec/matriculas-en-linea/#" target="_blank" rel="noopener">
+    Información de matrículas
+</a>
+        </div>
+        <div class="mega-links"><h3>Documentos y transparencia</h3>
+          <a href="paginas_menu/Proyecto_Educativo_Institucional.html">Proyecto Educativo Institucional</a>
+          <a href="paginas_menu/Planificacion_curricular.html">Planificación curricular</a>
+          <a href="paginas_menu/Rendicion_de_cuentas.html">Rendición de cuentas</a>
+          <a href="paginas_menu/Gestion_institucional.html">Gestión institucional</a>
+        </div>
+      </div>
+    </div>
+
+    <a class="nav-direct" href="paginas_menu/Galeria.html">Galería</a>
+    <a class="nav-direct" href="paginas_menu/Contactos.html">Contactos</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-content">
+    <h2>Bienvenidos a nuestra Unidad Educativa</h2>
+    <p>Un espacio para aprender, desarrollar habilidades y construir un futuro con valores.</p>
+    <a class="btn" href="#institucion">Conócenos</a>
+    <a class="btn" href="#oferta">Nuestra oferta académica</a>
+  </div>
+</div>
+
+<div class="quick">
+  <a href="paginas_menu/Educacion_inicial.html"><span>🎓</span>Oferta académica</a>
+  <a href="#noticias"><span>📰</span>Noticias y eventos</a>
+ <a href="https://juntos.educacion.gob.ec/matriculas-en-linea/#" target="_blank" rel="noopener">
+    <span>📝</span>Información de matrículas
+</a>
+  <a href="#contactos"><span>📍</span>Ubicación y contacto</a>
+</div>
+
+<section id="institucion">
+<div class="container">
+  <h2 class="section-title">¿Quiénes somos?</h2>
+  <p class="section-intro">Conoce la historia, identidad y valores de la Unidad Educativa “Jaime Roldós Aguilera”.</p>
+  <div class="two-col">
+    <div>
+      <h3>Reseña histórica</h3>
+      <p>La Unidad Educativa “Jaime Roldós Aguilera” se encuentra en Santo Domingo de los Tsáchilas, Ecuador. Su creación institucional se remonta al 8 de septiembre de 1980. Lleva el nombre en honor al expresidente ecuatoriano Jaime Roldós Aguilera.</p>
+      <p>La institución ofrece formación académica y técnica. Entre sus figuras profesionales se encuentran Electricidad, Informática, Mecánica Automotriz y Mecánica Industrial. La especialidad de Informática se incorporó en 1997 y ha fortalecido sus espacios y recursos mediante el trabajo de docentes, familias y proyectos institucionales.</p>
+    </div>
+    <img class="feature-img" src="imagenes_pagina_web/RESEÑAHIS.jpeg" alt="Edificio educativo">
+</section>
+
+<section id="noticias">
+<div class="container">
+<h2 class="section-title">Noticias y eventos institucionales</h2>
+<p class="section-intro">Un espacio para compartir acontecimientos, logros y actividades de la comunidad educativa.</p>
+<div class="grid">
+ <article class="card"><img src="imagenes_pagina_web/CG1.jfif" alt="Actividad académica"><h3>Actividades académicas</h3><p>Ferias de ciencias, concursos académicos y casas abiertas.</p></article>
+ <article class="card"><img src="imagenes_pagina_web/deportes.jfif" alt="Actividad deportiva"><h3>Eventos culturales y deportivos</h3><p>Encuentros deportivos, presentaciones culturales y celebraciones cívicas.</p></article>
+ <article class="card"><img src="imagenes_pagina_web/noticia.jfif" alt="Estudiantes en clase"><h3>Noticias institucionales</h3><p>[Publicar aquí noticias recientes con fecha y fotografías autorizadas.]</p></article>
+</div>
+</div>
+</section>
+
+<section id="galeria">
+<div class="container">
+<h2 class="section-title">Galería multimedia</h2>
+<p class="section-intro">Imágenes de la infraestructura, proyectos y actividades institucionales. Reemplaza las fotografías de ejemplo por imágenes propias autorizadas.</p>
+<div class="gallery">
+ <img src="imagenes_pagina_web/D4.jfif" alt="Actividad escolar de ejemplo">
+ <img src="imagenes_pagina_web/basica1.jfif" alt="Aula de ejemplo">
+ <img src="imagenes_pagina_web/colegio.png" alt="Infraestructura educativa de ejemplo">
+ <img src="imagenes_pagina_web/graduacion.jfif" alt="Graduación de ejemplo">
+ <img src="imagenes_pagina_web/proyecto.jfif" alt="Proyecto tecnológico de ejemplo">
+ <img src="imagenes_pagina_web/H2.jfif" alt="Comunidad educativa de ejemplo">
+</div>
+</div>
+</section>
+
+<section id="contactos">
+<div class="container">
+<h2 class="section-title">Contactos y ubicación</h2>
+<p class="section-intro">Comunícate con la institución mediante sus canales oficiales.</p>
+<div class="two-col">
+ <div class="card">
+  <h3>Unidad Educativa “Jaime Roldós Aguilera”</h3>
+  <p><strong>Dirección:</strong> Cdla. Unificados, calles Biblián y Catacocha, Santo Domingo de los Tsáchilas, Ecuador.</p>
+  <p><strong>Teléfonos:</strong> 3756-209 / 3758-566</p>
+  <p><strong>Correo:</strong> <a href="mailto:uejaimeroldosaguilera@hotmail.com">uejaimeroldosaguilera@hotmail.com</a></p>
+  <p><strong>Horario de atención:</strong> Martes: 1:30pm - 3pm</p>
+  <p><strong>Redes sociales:</strong> Facebook: Jaime Roldós Aguilera</p>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Unidad+Educativa+Jaime+Roldos+Aguilera+Santo+Domingo+Ecuador" target="_blank" rel="noopener">Ver ubicación en Google Maps</a>
+ </div>
+ <div class="card">
+  <h3>Formulario de contacto</h3>
+  <p>Este formulario es una muestra visual. Para recibir mensajes debe conectarse a un servicio o sistema institucional.</p>
+  <form onsubmit="event.preventDefault();alert('Este formulario es demostrativo y todavía no envía mensajes. Comunícate mediante el correo institucional.');">
+   <input type="text" placeholder="Nombres y apellidos" required>
+   <input type="email" placeholder="Correo electrónico" required>
+   <input type="text" placeholder="Asunto" required>
+   <textarea placeholder="Escribe tu mensaje" required></textarea>
+   <button type="submit">Enviar mensaje</button>
+  </form>
+ </div>
+</div>
+</div>
+</section>
+
+<footer>
+ <div class="footer-grid">
+  <div><h3>Unidad Educativa “Jaime Roldós Aguilera”</h3><p>Educación, valores y excelencia para construir un mejor futuro.</p></div>
+  <div>
+  <h3>Enlaces rápidos</h3>
+  <p><a href="index.html">Inicio</a></p>
+  <p><a href="paginas_menu/Educacion_inicial.html">Oferta académica</a></p>
+  <p><a href="paginas_menu/reseñahistorica.html">Reseña histórica</a></p>
+  <p><a href="paginas_menu/Galeria.html">Galería</a></p>
+  </div>
+  <div><h3>Contacto</h3><p>Santo Domingo de los Tsáchilas, Ecuador</p><p>3756-209 / 3758-566</p><p>uejaimeroldosaguilera@hotmail.com</p></div>
+ </div>
+ <div class="small">© 2026 Unidad Educativa “Jaime Roldós Aguilera”. Sitio web demostrativo académico.</div>
+</footer>
+
+<script>
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const megaNavInner = document.querySelector('.mega-nav-inner');
+mobileMenuBtn.addEventListener('click', () => {
+  const opened = megaNavInner.classList.toggle('mobile-open');
+  mobileMenuBtn.setAttribute('aria-expanded', opened);
+});
+document.querySelectorAll('.nav-trigger').forEach(trigger => {
+  trigger.addEventListener('click', () => {
+    const item = trigger.closest('.nav-item');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.nav-item.open').forEach(openItem => {
+      openItem.classList.remove('open');
+      openItem.querySelector('.nav-trigger').setAttribute('aria-expanded','false');
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+      trigger.setAttribute('aria-expanded','true');
+    }
+  });
+});
+document.querySelectorAll('.mega-panel a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item.open').forEach(item => item.classList.remove('open'));
+    megaNavInner.classList.remove('mobile-open');
+    mobileMenuBtn.setAttribute('aria-expanded','false');
+  });
+});
+document.addEventListener('click', event => {
+  if (!event.target.closest('.mega-nav')) {
+    document.querySelectorAll('.nav-item.open').forEach(item => item.classList.remove('open'));
+  }
+});
+</script>
+
+</body>
+</html>
